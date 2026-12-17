@@ -13,13 +13,13 @@ public class MotorCalistirCommand extends Command {
 
     @Override
     public void execute() {
-        // ARIF motorunu 0.8 (%80) hızla çalıştırır
+      
         motorSubsystem.motoruCalistir(0.8);
     }
 
     @Override
     public void end(boolean interrupted) {
-        // Komut bitince ARIF motorunu durdurur
+  
         motorSubsystem.motoruCalistir(0.0);
     }
 }
